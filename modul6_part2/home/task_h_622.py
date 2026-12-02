@@ -1,0 +1,16 @@
+# Завдання 2
+# Користувач вводить слово. Зробіть першу та останню
+# літеру великою. Виправіть помилку в коді
+# word = input("Введіть слово: ")
+#
+# result = word[0].isupper() + word + word[-1].isupper()
+#
+# print(result)
+
+# Виправлений код
+
+word = input("Введіть слово: ")
+
+result = word[0].upper() + word[1:-1] + word[-1].upper()
+
+print(result)
