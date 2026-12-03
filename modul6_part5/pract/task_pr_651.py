@@ -18,14 +18,15 @@
 bad_names = [
     " іванов пЕТРО",
     "сидорЕНКО марія ",
-    " Коваленко АНДРІЙ",
+    " Коваленко    АНДРІЙ",
     " мИХАЙЛЕНКО оЛЕНА ",
 ]
 
 corrected_names = []
 
 for name in bad_names:
-    corrected_names.append(name.strip().title())
+    name = " ".join(name.split())
+    corrected_names.append(name.title())
 
 for name in corrected_names:
     print(f'"{name}"')
