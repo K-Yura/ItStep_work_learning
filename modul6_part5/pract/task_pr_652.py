@@ -27,6 +27,4 @@ for password in bad_passwords:
     if password.isdigit() and len(password) == 16:
         password = password[:4] + "********" + password[-4:]
         hidden_passwords.append(password)
-
-for password in hidden_passwords:
-    print(f'"{password}"')
+        print(f'"{password}"')
