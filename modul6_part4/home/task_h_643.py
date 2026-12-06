@@ -34,11 +34,10 @@ counts = [0, 0, 0, 0, 0]
 while True:
     print("*" * 35)
     print("ВАРІАНТИ ВІДПОВІДЕЙ ОПИТУВАННЯ")
-    print(f'"{ANSWER_OPTION_1}" - надрукуйте, або введіть 1')
-    print(f'"{ANSWER_OPTION_2}" - надрукуйте, або введіть 2')
-    print(f'"{ANSWER_OPTION_3}" - надрукуйте, або введіть 3')
-    print(f'"{ANSWER_OPTION_4}" - надрукуйте, або введіть 4')
-    print(f'"{ANSWER_OPTION_5}" - надрукуйте, або введіть 5')
+
+    for i in range(len(answers)):
+        print(f'"{answers[i]}" - надрукуйте, або введіть {i + 1}')
+
     print("Для завершення введіть END")
     print("*" * 35)
 
