@@ -19,7 +19,7 @@
 def get_positive_number(prompt):
     number = int(input(prompt))
 
-    while number < 0:
+    while number <= 0:
         number = int(input(prompt))
 
     return number
